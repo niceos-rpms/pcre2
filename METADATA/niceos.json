@@ -1,0 +1,113 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:pcre2project:pcre2:*:*:*:*:*:*:*:*",
+      "reason": "github PCRE2Project/pcre2"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:pcre2:pcre2:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Provides": [
+      "pcre = 10.45-1",
+      "pcre-devel = 10.45-1",
+      "pcre2-tools = 10.45-1",
+      "pcre2-utf16 = 10.45-1",
+      "pcre2-utf32 = 10.45-1"
+    ],
+    "Requires": [
+      "bzip2-libs",
+      "libgcc",
+      "libstdc++",
+      "pcre2 = 10.45-1",
+      "pcre2-libs = 10.45-1",
+      "readline"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/pcre2@10.45-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "263b0a5616fc5b6f993626d3a56646935dbf8a8f51dcb221a977a45c1e67e3a2",
+  "metadata_format": 2,
+  "package_dir": "pcre2",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/pcre2.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "pcre2-10.45.tar.bz2",
+        "gost12": "be37ad29cb5c3d1efc1749060d226f6487428d4cbc88206b743a0febeac64964",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "pcre2-10.45.tar.bz2",
+        "remote_url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.45/pcre2-10.45.tar.bz2",
+        "sha256": "21547f3516120c75597e5b30a992e27a592a31950b5140e7b8bfde3f192033c4",
+        "size": 2072403,
+        "token": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.45/pcre2-10.45.tar.bz2",
+        "wanted": "pcre2-10.45.tar.bz2"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "10.45-1",
+    "gost12": "e76123c97a2bebf6eef15ab5068ac55227a7a1db23896a6b4e8a68381bde75d2",
+    "license": "BSD-3-Clause WITH PCRE2-exception",
+    "name_tag": "pcre2",
+    "preprocessed_sha256": "c3d663d55b0ab5d1a275768c64d71dfb0f33c24c07c94533063c4d9d36a8bcfc",
+    "release": "1",
+    "sha256": "92d4e667b6b67cd90ed5db9c4533066598b52fede862b5e84ec915665ec1f45d",
+    "summary": "The PCRE2 library for working with regular expressions",
+    "url": "https://github.com/PCRE2Project/pcre2",
+    "version": "10.45"
+  },
+  "upstream_hints": {
+    "github": [
+      "PCRE2Project/pcre2"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "pcre2-10.45.tar.bz2",
+      "gost12": "be37ad29cb5c3d1efc1749060d226f6487428d4cbc88206b743a0febeac64964",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "pcre2-10.45.tar.bz2",
+      "remote_url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.45/pcre2-10.45.tar.bz2",
+      "sha256": "21547f3516120c75597e5b30a992e27a592a31950b5140e7b8bfde3f192033c4",
+      "size": 2072403,
+      "token": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.45/pcre2-10.45.tar.bz2",
+      "wanted": "pcre2-10.45.tar.bz2"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "pcre2",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "10.45-1",
+    "name": "pcre2",
+    "release": "1",
+    "version": "10.45"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "pcre2.spec",
+    "gost12": "e76123c97a2bebf6eef15ab5068ac55227a7a1db23896a6b4e8a68381bde75d2",
+    "preprocessed_sha256": "c3d663d55b0ab5d1a275768c64d71dfb0f33c24c07c94533063c4d9d36a8bcfc",
+    "sha256": "92d4e667b6b67cd90ed5db9c4533066598b52fede862b5e84ec915665ec1f45d"
+  }
+}
